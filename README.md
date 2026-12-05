@@ -6,7 +6,7 @@ AirSentinel watches every air handling unit in a fleet of buildings. It names th
 
 **Live:** https://airsentinel.twinstackstudio.com
 
-> Final Year Project (BS Computer Science). The original 2024 version is in [Final_Year_Project_AHU](https://github.com/Bhatti89/Final_Year_Project_AHU); this repository shows the rebuilt version.
+> Final Year Project (BS Computer Science).
 
 ![AirSentinel command centre](./assets/airsentinel-dashboard.png)
 
